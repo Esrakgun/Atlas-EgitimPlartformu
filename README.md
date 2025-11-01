@@ -139,20 +139,20 @@ Barındırma	Vercel
 
 # 💬 İletişim :
 
-Proje hakkında sorularınız varsa, lütfen benimle iletişime geçin: E-posta: akgundogduesr@gmail.com
+Proje hakkında sorularınız varsa, lütfen benimle iletişime geçin..
+E-posta: akgundogduesr@gmail.com
 
 ---
 
 # 🖼️ Görseller-Hikaye görünümü:
 
-https://github.com/user-attachments/assets/aceaad10-ade8-42d6-a92e-72fc41a4894a
+https://github.com/user-attachments/assets/39b2df33-0130-4865-ae38-98cd22407739
 
-https://github.com/user-attachments/assets/cbf64562-3319-4172-acf7-137cfdfb6b46
+https://github.com/user-attachments/assets/b21b65ff-a630-4a7f-936a-d8c49979b46a
 
-https://github.com/user-attachments/assets/a7ab7486-2ffc-4e7b-8380-a9c387f02680
+https://github.com/user-attachments/assets/bb0f7a5f-ae0d-4f4b-9bd9-00d353487033
 
-https://github.com/user-attachments/assets/66646099-bbc8-4662-802e-982267f8e375
-
+https://github.com/user-attachments/assets/60434ffb-c257-4b21-9c24-8a630c518a8c
 
 
 
