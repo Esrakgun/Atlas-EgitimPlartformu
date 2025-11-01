@@ -1,0 +1,22 @@
+
+
+:root {
+  --bg: #0b0f1a;         /* ana arka plan */
+  --panel: #121828;      /* kart/side panel */
+  --border: #1f2a44;     /* çerçeve */
+  --text: #e5e7eb;       /* metin */
+  --muted: #9aa4b2;      /* ikincil metin */
+  --primary: #22d3ee;    /* neon-cyan */
+  --accent: #a78bfa;     /* neon-mor */
+  --danger: #fb7185;     /* uyarı */
+  --success: #34d399;    /* başarı */
+  --grad-1: #0ea5e9;     /* gradient sol */
+  --grad-2: #a855f7;     /* gradient sağ */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #0b0f1a;
+    --text: #e5e7eb;
+  }
+}
